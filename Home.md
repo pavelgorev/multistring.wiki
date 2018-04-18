@@ -13,4 +13,5 @@ Smart XML Multistring is a package providing you an intuitive interface to creat
 * fast editing the localizations' data and text without the need to deal with the raw XML-file;
 * ability to edit the text through the inspector;
 * using the objects containing the multiple localization text as a string;
-* managing enumerations so that their int values may be cast into the text.
+* managing enumerations so that their int values may be cast into the text;
+* searching for the text through all scenes from the "Assets" folder.
