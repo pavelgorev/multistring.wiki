@@ -21,4 +21,4 @@ Load Smart XML Multistring: [LINK].
 
 
 ***
-### [► GetStarted](https://github.com/pavelgorev/multistring/wiki/1.-Getting-Started)
+### [► Get Started](https://github.com/pavelgorev/multistring/wiki/1.-Getting-Started)
