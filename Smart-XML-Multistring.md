@@ -1,5 +1,5 @@
 # Introduction
-Smart XML Multistring is a package providing you an intuitive interface to create and track multiple text localizations. The interface is deeply integrated to the Unity 3D editor.
+Smart XML Multistring is a package providing you an intuitive interface to create and track multiple text localizations. The interface is deeply integrated to the Unity 3D editor. The package code is written in C#.
 
 ### Runtime features:
 * working with Windows, Android and iOS platform;
@@ -10,5 +10,7 @@ Smart XML Multistring is a package providing you an intuitive interface to creat
 
 ### Editor features:
 * convinient and robust editor interface;
-* editing the localizations' data and text without the need to deal with the raw XML-file
-* 
+* fast editing the localizations' data and text without the need to deal with the raw XML-file;
+* ability to edit the text through the inspector;
+* using the objects containing the multiple localization text as a string;
+* managing enumerations so that their int values may be cast into the text.
