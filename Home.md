@@ -20,4 +20,5 @@ Load Smart XML Multistring: [LINK].
 * searching for the text through game objects in all scenes, scriptable objects and prefabs.
 
 
-[► GetStarted](https://github.com/pavelgorev/multistring/wiki/1.-Getting-Started)
+***
+### [► GetStarted](https://github.com/pavelgorev/multistring/wiki/1.-Getting-Started)
