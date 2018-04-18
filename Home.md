@@ -18,3 +18,6 @@ Load Smart XML Multistring: [LINK].
 * simple casting the localized data to string in code;
 * simple casting enumerations to the text;
 * searching for the text through game objects in all scenes, scriptable objects and prefabs.
+
+
+[► GetStarted](https://github.com/pavelgorev/multistring/wiki/1.-Getting-Started)
