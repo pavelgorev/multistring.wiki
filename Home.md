@@ -21,4 +21,4 @@ Load Smart XML Multistring: [LINK].
 
 
 ***
-### [► Data representation](https://github.com/pavelgorev/multistring/wiki/1.1.-Data-representation)
+### [► Getting Started](https://github.com/pavelgorev/multistring/wiki/1.-Getting-Started)
