@@ -9,7 +9,7 @@ Load Smart XML Multistring from Unity Asset Store: [LINK].
 * text switching without reloading a scene;
 * compatibility with the embedded "Text" component of Unity 3D;
 * prefabs for the language switching are included in the project;
-* detecting system language according to the user's settings.
+* detecting system language at the first start of the game.
 
 ### Editor features:
 * convinient and robust editor interface;
