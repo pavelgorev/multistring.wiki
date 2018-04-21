@@ -6,7 +6,7 @@ Load Smart XML Multistring from Unity Asset Store: [LINK].
 
 ### Runtime features:
 * working with Windows, Android and iOS platform;
-* text switching without reloading of a scene;
+* text switching without reloading a scene;
 * compatibility with the embedded "Text" component of Unity 3D;
 * prefabs for the language switching are included in the project;
 * detecting system language according to the user's settings.
