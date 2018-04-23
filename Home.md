@@ -19,6 +19,11 @@ Load Smart XML Multistring from Unity Asset Store: [LINK].
 * simple casting enumerations to the text;
 * searching for the text through game objects in all scenes, scriptable objects and prefabs.
 
+### Video demonstration
+
+<a href="https://www.youtube.com/watch?v=lVFdFoj83a8">
+    <img src="https://github.com/pavelgorev/multistring/blob/master/videoPreview%20copy.jpg" width="512">
+</a>
 
 ***
 ### [► Getting Started](https://github.com/pavelgorev/multistring/wiki/1.-Getting-Started)
