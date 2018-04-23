@@ -21,7 +21,7 @@ Load Smart XML Multistring from Unity Asset Store: [LINK].
 
 ### Video demonstration
 
-<a href="https://www.youtube.com/watch?v=lVFdFoj83a8">
+<a href="https://www.youtube.com/watch?v=Sy4gmEMGB08">
     <img src="https://github.com/pavelgorev/multistring/blob/master/videoPreview%20copy.jpg" width="512">
 </a>
 
