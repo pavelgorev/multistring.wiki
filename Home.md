@@ -4,7 +4,7 @@ Smart XML Multistring is a package providing you an intuitive interface to creat
 
 The runtime functionality has been used on my previous five projects. The editor functionality has been tested on my ongoing project.
 
-Load Smart XML Multistring from Unity Asset Store: [LINK].
+[Load Smart XML Multistring from Unity Asset Store.](https://www.assetstore.unity3d.com/en/#!/content/118965)
 
 ### Runtime features:
 * working with Windows, Android and iOS platform;
